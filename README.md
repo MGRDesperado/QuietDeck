@@ -1,7 +1,7 @@
 <p align="center"><img width="100%" src="quiet-deck.png" alt="Quiet Deck"></p>
 
 <p align="center">
-<a href="#download"><img src="version.svg" alt="Version 1.0"></a>
+<a href="#download"><img src="version-1-0.svg" alt="Version 1.0"></a>
 <img src="tests.svg" alt="16 local test suites passed">
 <img src="platform.svg" alt="Android TV 8.0+">
 <img src="ads.svg" alt="Free and ad-free">
